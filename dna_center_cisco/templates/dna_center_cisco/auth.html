@@ -1,0 +1,12 @@
+{% extends "dna_center_cisco/base.html" %}
+{% block content %}
+<h2>Authentication Result</h2>
+
+{% if success %}
+    <p class="success">✅ Authentication successful!</p>
+    <h3>Token</h3>
+    <div class="token-box">{{ token }}</div>
+{% else %}
+    <p class="error">❌ Authentication failed. Check console/logs.</p>
+{% endif %}
+{% endblock %}
